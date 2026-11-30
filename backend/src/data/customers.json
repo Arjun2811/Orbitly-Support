@@ -1,0 +1,69 @@
+[
+  {
+    "customer_id": "cus_1001",
+    "name": "Maya Chen",
+    "email": "maya.chen@example.com",
+    "phone_last4": "4821",
+    "company": "Helio Robotics",
+    "tier": "enterprise",
+    "billing_cycle": "annual",
+    "seats": 120,
+    "contract": { "status": "active", "renewal_in_days": 92, "auto_renew": false, "account_manager": "Dana Whitfield" },
+    "last_charge": { "amount": 54000, "days_ago": 273, "currency": "USD" },
+    "refunds_last_12mo": 0
+  },
+  {
+    "customer_id": "cus_1002",
+    "name": "Jordan Lee",
+    "email": "jordan.lee@example.com",
+    "phone_last4": "1937",
+    "company": "Lee Design Studio",
+    "tier": "pro",
+    "billing_cycle": "monthly",
+    "seats": 6,
+    "contract": { "status": "active", "renewal_in_days": 20, "auto_renew": true, "account_manager": null },
+    "last_charge": { "amount": 144, "days_ago": 10, "currency": "USD" },
+    "usage_pct_of_quota": 22,
+    "refunds_last_12mo": 0
+  },
+  {
+    "customer_id": "cus_1003",
+    "name": "Sam Patel",
+    "email": "sam.patel@example.com",
+    "phone_last4": "5550",
+    "company": "Patel Logistics",
+    "tier": "pro",
+    "billing_cycle": "annual",
+    "seats": 14,
+    "contract": { "status": "past_due", "renewal_in_days": 310, "auto_renew": true, "account_manager": null },
+    "last_charge": { "amount": 3360, "days_ago": 55, "currency": "USD" },
+    "usage_pct_of_quota": 64,
+    "refunds_last_12mo": 0
+  },
+  {
+    "customer_id": "cus_1004",
+    "name": "Alex Rivera",
+    "email": "alex.rivera@example.com",
+    "phone_last4": "0042",
+    "company": null,
+    "tier": "free",
+    "billing_cycle": null,
+    "seats": 2,
+    "contract": { "status": "active", "renewal_in_days": null, "auto_renew": false, "account_manager": null },
+    "last_charge": null,
+    "refunds_last_12mo": 0
+  },
+  {
+    "customer_id": "cus_1005",
+    "name": "Priya Nair",
+    "email": "priya.nair@example.com",
+    "phone_last4": "7713",
+    "company": "Nair Health Analytics",
+    "tier": "enterprise",
+    "billing_cycle": "annual",
+    "seats": 340,
+    "contract": { "status": "expired", "renewal_in_days": -12, "auto_renew": false, "account_manager": "Marcus Okafor" },
+    "last_charge": { "amount": 122400, "days_ago": 377, "currency": "USD" },
+    "refunds_last_12mo": 0
+  }
+]
