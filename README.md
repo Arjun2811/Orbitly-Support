@@ -2,7 +2,7 @@
 
 A full-stack support agent for **Orbitly**, a fictional workflow-automation SaaS with Free, Pro and Enterprise plans. Customers can type or talk to the same agent, in the same session. The agent verifies identity, checks subscription tier and contract status, pulls tier-specific policy docs from a vector DB, and runs simulated account actions. Every step streams to the UI as it happens, and an observability drawer shows the prompt trace, latency, tokens and cost for each turn.
 
-**Live demo:** _<your Vercel URL>_ · **Walkthrough:** _<your Loom URL>_
+**Live demo:** https://orbitly-support.vercel.app · **Walkthrough:** https://www.loom.com/share/113a0406cefe40bc896906185ff40f72
 
 | | |
 |---|---|
